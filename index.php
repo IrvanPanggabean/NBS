@@ -1,59 +1,35 @@
 <!DOCTYPE html>
-    <div class="container">
-      <div class="section-title">
-        <h2>Organization Structure</h2>
-      </div>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. Naomi Bersama Selaras | Infrastructure & Land Mapping</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Container -->
+    <header id="global-header"></header>
 
-      <div class="org-chart">
-        <div class="org-card main">Director<br><span>Anggiat Tulus Sitorus</span></div>
-
-        <div class="org-row">
-          <div class="org-card">Project Manager</div>
-          <div class="org-card">Finance Manager</div>
-          <div class="org-card">Finance & Tax</div>
+    <!-- Main Content Container -->
+    <main id="main-content">
+        <div class="page-loader">
+            <div class="loader-spinner"></div>
+            <p>Loading...</p>
         </div>
-      </div>
-    </div>
-  </section>
+    </main>
 
-  <!-- Contact -->
-  <section class="contact section" id="contact">
-    <div class="container">
-      <div class="section-title">
-        <h2>Contact Us</h2>
-      </div>
+    <!-- Footer Container -->
+    <footer id="global-footer"></footer>
 
-      <div class="contact-grid">
-        <div class="contact-box">
-          <h3>Office Address</h3>
-          <p>
-            Jl. Raya Narogong Km 12.5, Cileungsi, Bogor, Jawa Barat
-          </p>
-        </div>
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to top" title="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
 
-        <div class="contact-box">
-          <h3>Phone</h3>
-          <p>+62 2180471028</p>
-          <p>+62 81398457130</p>
-          <p>+62 81317560341</p>
-          <p>+62 85694522999</p>
-        </div>
-
-        <div class="contact-box">
-          <h3>Email</h3>
-          <p>naomibersamaselaras@gmail.com</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <p>© 2026 PT. Naomi Bersama Selaras. All Rights Reserved.</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
